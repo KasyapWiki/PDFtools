@@ -1,3 +1,4 @@
+Created as part of open knowledge initiatives by IIIT to support PDF optimization for cataloging workflows, especially in library and archival contexts.
 # PDF Optimizer In-Place
 
 This Python tool removes blank pages from PDF files and optionally reduces their file size by rebuilding them at lower resolution. It supports batch processing of entire folders and includes a GUI for ease of use.
